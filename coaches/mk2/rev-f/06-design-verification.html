@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 Design Verification (Mk-2 Rev F) &middot; Coaches Corner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=JetBrains+Mono:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../coaches.css">
+</head><body>
+<header class="mast"><div class="inner">
+  <a class="wm" href="../../index.html">Coaches<span>Corner</span></a>
+  <nav><a href="../../index.html">Overview</a><a href="../../cards.html">Task Cards</a><a href="../../plan.html">The Plan</a><a href="../../parts.html">Parts &amp; Budget</a><a href="../../mk2/index.html" class=on>Mk-2 Robot</a><a href="../../index.html#printables">Printables</a><a class="back" href="../../../index.html">&larr; Team Site</a></nav>
+</div></header>
+<div class="inner mk2doc" style="--mod:#9b7fd1">
+<p class="crumb"><a href="../index.html">Mk-2 Robot</a> &rsaquo; <a href="../index.html#rev-f">Revision F</a> &rsaquo; 06</p>
+<header class="dochead">
+  <div class="dh-txt"><div class="num">06</div><h1>Design Verification</h1><p class="subt">How the design was checked and simulated before anything was printed — ready for the engineering portfolio.</p>
+    <dl class="facts"><div><dt>Tools</dt><dd>build123d CAD, OpenCascade booleans, a contact-dynamics ball simulator, REV and goBILDA STEP files</dd></div></dl><a class="pdfbtn" href="pdf/06_Design-Verification.pdf" download>Download the PDF &middot; 1.0 MB</a>
+    <p class="revtag">Mk-2 kit &middot; Rev F · 30 Nov 2026</p></div>
+  <div class="dh-img"><img src="img/assembly-front-right-3089ef.webp" alt=""></div>
+</header>
+<nav class="doctoc"><a href="00-start-here-coach-guide.html">00 Coach Guide</a><a href="01-install-day-and-electronics.html">01 Install Day + Electronics</a><a href="02-cassette-intake-ramp-kicker.html">02 Cassette: Intake, Ramp + Kicker</a><a href="03-turret-and-launcher.html">03 Turret + Launcher</a><a href="04-wiring-and-cables.html">04 Wiring + Cables</a><a href="05-part-drawings.html">05 Part Drawings</a><a href="06-design-verification.html" class=on>06 Design Verification</a><a href="07-parts-pull-list.html">07 Parts Pull List</a><a href="08-print-tracker.html">08 Print Tracker</a><a href="09-insert-map.html">09 Insert Map</a></nav>
+<div class="docbody"><h2>Design verification</h2><p class="lead">Nothing here has been printed yet. These are the checks every design change has to pass — run on the CAD itself — and the simulations that shaped the design.</p><div class="tw"><table><thead><tr><th>Check</th><th>What it does</th><th>Result</th></tr></thead><tbody><tr><td>Interference</td><td>every printed part against every other part, motor, hub, battery and the chassis</td><td>0 overlaps</td></tr><tr><td>Real REV chassis</td><td>every printed part against REV's own STEP of the Mecanum Drivetrain Kit V2</td><td>0 clashes</td></tr><tr><td>Cassette drop-in</td><td>the cassette lowered 80 mm into the bay past REV's axle ends and collars</td><td>0 hits</td></tr><tr><td>Turret sweep</td><td>launcher, motors, belts, plugs and camera at every 15° of turret rotation</td><td>0 hits</td></tr><tr><td>Pinpoint pods</td><td>goBILDA's STEP in nominal, full-extension and full-retraction poses, both pods</td><td>0 clashes</td></tr><tr><td>Tool access</td><td>a driver shaft and handle from every screw head (a 5.5 mm nut driver for rail nuts)</td><td>every screw reachable, in install order</td></tr><tr><td>Ball path</td><td>one ball from the tile to the flywheel; off-centre balls; worn flaps; four balls held</td><td>pass</td></tr><tr><td>Kicker physics</td><td>contact simulation of one ball: 3 sizes × 3 wheel stiffnesses × 2 grips, at 2 wheel speeds</td><td>36 of 36 reach the flywheel</td></tr><tr><td>Four-ball match</td><td>drive in, load the magazine, hold 4, fire 4 — 10 variations</td><td>10 of 10 pass</td></tr></tbody></table></div><h2>Why the kicker looks the way it does</h2><p class="lead">Simulation showed two traps. Side wheels that touch a resting ball hold a lone ball 12–19 mm short of the stop, and a driven wheel opposite a free idler only spins a ball in place. So on this robot the wheels clear a resting ball, both are driven, and a servo paddle bumps the ball up into them.</p><div class="grid g1"><figure class="pic"><a href="img/kicker-sim-bf9b24.webp"><img src="img/kicker-sim-bf9b24.webp" alt="" loading="lazy"></a></figure></div><h2>Four balls, a whole match sequence</h2><p class="lead">The whole robot in simulation, against a distance field built from the CAD. Ball size (68.6–73.7 mm), driving speed, flap stiffness and friction are varied; each run drives in, loads the magazine, holds four and fires four.</p><div class="grid g1"><figure class="pic"><a href="img/full-summary-3d88cb.webp"><img src="img/full-summary-3d88cb.webp" alt="" loading="lazy"></a></figure></div></div>
+<nav class="pn"><a href="05-part-drawings.html">&larr; 05 Part Drawings</a><a href="07-parts-pull-list.html">07 Parts Pull List &rarr;</a></nav>
+</div>
+<footer><div class="inner">
+  <p>FIRST Tech Challenge Team 22257 &middot; Herobotix, Heritage Academy Gateway &middot; 2026&ndash;2027 season</p>
+  <p class="sm">Coach-maintained. The rest of this site belongs to the team.</p>
+</div></footer>
+
+</body></html>
